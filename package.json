@@ -1,0 +1,24 @@
+{
+  "name": "sandwich-agent",
+  "version": "0.1.0",
+  "description": "AI Agent that detects and avoids MEV sandwich attacks using MagicBlock Private Payment API",
+  "main": "dist/index.js",
+  "scripts": {
+    "demo": "ts-node demo.ts",
+    "build": "anchor build",
+    "deploy": "anchor deploy",
+    "test": "anchor test",
+    "dev": "anchor build && ts-node demo.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.91.0",
+    "@solana/spl-token": "^0.4.6",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}

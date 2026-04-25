@@ -1,0 +1,19 @@
+[package]
+name = "sandwich_agent"
+type = "program"
+version = "0.1.0"
+license = "MIT"
+readme = "README.md"
+
+[programs.devnet]
+sandwich_agent = "SndwchAgtxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+[registry]
+url = "https://api.github.com/repos/coral-xyz/crates-registry/raw/master"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha --require ts-node/register tests/**/*.test.ts"
